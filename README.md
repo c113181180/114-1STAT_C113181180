@@ -1,1 +1,5 @@
 # 114-1STAT_C113181180
+## 理財習慣與消費行為之關聯性
+## LEADER'S NAME:張慈恩
+## SID:C113181180
+URL:https://github.com/c113181180/114-1STAT_C113181180/edit/main/README.md
